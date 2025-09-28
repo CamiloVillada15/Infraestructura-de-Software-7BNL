@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>SIGI - Dashboard</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      height: 100vh;
+    }
+    /* Sidebar */
+    .sidebar {
+      background: #111827;
+      color: white;
+      width: 220px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 20px;
+    }
+    .sidebar h2 {
+      margin: 0 0 20px 0;
+    }
+    .menu a {
+      display: block;
+      color: white;
+      text-decoration: none;
+      padding: 10px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+    .menu a:hover {
+      background: #1f2937;
+    }
+    .footer {
+      font-size: 0.8em;
+      color: #9ca3af;
+    }
+
+    /* Main */
+    .main {
+      flex: 1;
+      background: #374151;
+      padding: 20px;
+      color: white;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: white;
+      padding: 8px 12px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+    .topbar input {
+      border: 1px solid #ccc;
+      padding: 6px;
+      border-radius: 6px;
+      width: 300px;
+    }
+    .content {
+      background: #1f2937;
+      padding: 20px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="sidebar">
+    <div>
+      <h2>SIGI</h2>
+      <div class="menu">
+        <a href="index.html">📊 Dashboard</a>
+        <a href="inventario.html">📦 Inventario</a>
+        <a href="transferencias.html">🔄 Transferencias</a>
+        <a href="reportes.html">📑 Reportes</a>
+        <a href="configuracion.html">⚙️ Configuración</a>
+        <a href="login.html">🚪 Cerrar Sesión</a>
+      </div>
+    </div>
+    <div class="footer">SIGI v1.0</div>
+  </div>
+
+  <div class="main">
+    <div class="topbar">
+      <input type="text" placeholder="Buscar en SIGI...">
+      <span>🔔</span>
+    </div>
+    <div class="content">
+  <h1>Reportes</h1>
+  <p>Genera reportes para visualizar la información del sistema.</p>
+
+  <h3 style="margin-top:20px;">Tipos de reportes disponibles</h3>
+  <ul>
+    <li>📊 Reporte de Inventario Actual</li>
+    <li>📈 Reporte de Transferencias por Mes</li>
+    <li>📉 Reporte de Productos con Bajo Stock</li>
+    <li>💰 Reporte de Márgenes de Ganancia</li>
+  </ul>
+
+  <h3 style="margin-top:20px;">Reportes recientes</h3>
+  <ul>
+    <li>✔️ Inventario actualizado (Septiembre)</li>
+    <li>✔️ Transferencias del último trimestre</li>
+  </ul>
+
+  <button style="margin-top:20px; padding:10px; background:#10b981; color:white; border:none; border-radius:6px; cursor:pointer;">
+    📄 Generar Reporte
+  </button>
+</div>
+  </div>
+</body>
+</html>
+
+

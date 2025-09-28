@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>SIGI - Login</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f3f4f6;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background: white;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      width: 320px;
+      text-align: center;
+    }
+    .card h2 {
+      margin-bottom: 1rem;
+      color: #1e3a8a;
+    }
+    .input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    .btn {
+      width: 100%;
+      padding: 10px;
+      background: #1e3a8a;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    .btn:hover {
+      background: #1d4ed8;
+    }
+    .links {
+      margin-top: 12px;
+      font-size: 0.9em;
+    }
+    .links a {
+      text-decoration: none;
+      color: #1e3a8a;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>SIGI</h2>
+    <p>Sistema Integral de Gestión de Inventarios</p>
+    <form action="index.html">
+      <input type="text" placeholder="Usuario" class="input" required>
+      <input type="password" placeholder="Contraseña" class="input" required>
+      <button type="submit" class="btn">Ingresar</button>
+    </form>
+    <div class="links">
+      <a href="#">¿Olvidaste tu contraseña?</a>
+    </div>
+  </div>
+</body>
+</html>
+
